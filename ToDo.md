@@ -22,3 +22,19 @@ Cibles:
 * email mairies (Arnold)
 * bot Twitter : hashtag => informatique, bootcamp, programmation, web, design, digital, formation, mooc, openclassroom, lewagon, simplon, bordeaux, gironde (Arnold)
 * facebook
+
+Funnel
+
+Récupération emails/twitter cibles
+|
+v
+Envoi emails/ tweet
+|
+v
+Inscription email des cibles depuis LP
+|
+v
+Email confirmation
+|
+v
+Envoi newsletter
