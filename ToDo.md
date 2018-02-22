@@ -17,9 +17,6 @@ Formulaire => mailchimp
 * Google Analytics: 
   * créer compte OK
   * créer balises campagnes OK
-    * Twitter: http://bit.ly/thp-twitter
-    * Email: http://bit.ly/thp-email
-    * Reddit: http://bit.ly/thp-reddit
 
 3/ Acquisition
 
