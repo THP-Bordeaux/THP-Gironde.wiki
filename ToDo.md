@@ -11,8 +11,8 @@ Cibles:
 
 2/ Config => Simon
 
-API mailchimp 
-Google Analytics
+* API mailchimp 
+* Google Analytics
 
 3/ Acquisition
 
