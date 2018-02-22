@@ -15,4 +15,5 @@ API mailchimp => Simon
 
 * reddit
 * forum it : developpez.com...
-* twitter, facebook
+* bot Twitter
+* facebook
