@@ -14,8 +14,9 @@ Formulaire => mailchimp
 2/ Config => Simon
 
 * API mailchimp 
-* Google Analytics: créer balises campagnes
-  * test
+* Google Analytics: 
+  * créer compte OK
+  * créer balises campagnes
 
 3/ Acquisition
 
