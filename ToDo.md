@@ -3,12 +3,13 @@ CTA: Inscription liste email
 1/ Réa landing page => Jérem
 
 Cibles:
-
 * student
 * reconversion
 * senior
 * polyvalent
 * cityhall
+
+Formulaire (prénom + email dans BDD) => Arnold
 
 2/ Config => Simon
 
