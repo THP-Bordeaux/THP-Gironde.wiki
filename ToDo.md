@@ -1,6 +1,6 @@
 CTA: Inscription liste email
 
-1/ Réa landing page
+1/ Réa landing page => Jérem
 
 Cibles:
 
@@ -19,5 +19,5 @@ Cibles:
 
 * reddit
 * forum it : developpez.com...
-* bot Twitter
+* bot Twitter: mairies (Arnold)
 * facebook
