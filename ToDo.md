@@ -11,7 +11,7 @@ CTA: Inscription liste email
 
 API mailchimp => Simon
 
-2/ Acquisition
+3/ Acquisition
 
 * reddit
 * forum it : developpez.com...
