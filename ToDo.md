@@ -26,7 +26,7 @@ Formulaire => mailchimp
 * reddit
 * forum it : developpez.com...
 * email mairies (Arnold)
-* bot Twitter : hashtag => informatique, bootcamp, programmation, web, design, digital, formation, mooc, openclassroom, lewagon, simplon, ecole42, bordeaux, gironde (Arnold)
+* bot Twitter : hashtag => informatique, bootcamp, programmation, fullstack, mooc, openclassroom, lewagon, simplon, ecole42, bordeaux, gironde, PeerLearning, RubyOnRails, PoleEmploi, startup, JavaScript, CodeCademy, OdinProject, FreeCodeCamp (Arnold)
 * facebook
 
 Workflow
