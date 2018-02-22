@@ -27,8 +27,8 @@ Formulaire => mailchimp
 * forum it : developpez.com...
 * email mairies (Arnold)
 * bot Twitter : 
-  * hashtag => informatique, bootcamp, programmation, FullStack, MOOC, OpenClassrooms, LeWagon, SimplonCo, Ecole42, bordeaux, gironde, PeerLearning, RubyOnRails, PoleEmploi, startup, JavaScript, CodeCademy, OdinProject, FreeCodeCamp,FrenchTech, numérique, #EdTech #TransfoNum, #WomenInTech, #LearnToCode, #StationF (Arnold)
-  * hashtag actu: Bure, biathlon, drones
+  * hashtag => #informatique, #bootcamp, #programmation, #FullStack, #MOOC, #bordeaux, #gironde, PeerLearning, RubyOnRails, PoleEmploi, #startup, #JavaScript, #CodeCademy, #OdinProject, #FrenchTech, #numérique, #EdTech #TransfoNum, #WomenInTech, #LearnToCode, #StationF 
+  * hashtag actu: Bure, biathlon, #drones
 * facebook
 
 Workflow
