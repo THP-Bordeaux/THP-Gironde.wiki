@@ -9,7 +9,7 @@ Cibles:
 * polyvalent
 * cityhall
 
-Formulaire (prénom + email dans BDD) => Arnold
+Formulaire => mailchimp
 
 2/ Config => Simon
 
