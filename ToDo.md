@@ -19,5 +19,6 @@ Cibles:
 
 * reddit
 * forum it : developpez.com...
-* bot Twitter: mairies (Arnold)
+* email mairies (Arnold)
+* bot Twitter : hashtag => informatique, bootcamp, programmation, web, design, digital, formation, mooc, openclassroom, lewagon, simplon, bordeaux, gironde
 * facebook
