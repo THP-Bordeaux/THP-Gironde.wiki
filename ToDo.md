@@ -8,6 +8,7 @@ Cibles:
 * reconversion
 * senior
 * polyvalent
+* cityhall
 
 2/ Config => Simon
 
