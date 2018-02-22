@@ -23,18 +23,10 @@ Cibles:
 * bot Twitter : hashtag => informatique, bootcamp, programmation, web, design, digital, formation, mooc, openclassroom, lewagon, simplon, bordeaux, gironde (Arnold)
 * facebook
 
-Funnel
+Workflow
 
-Récupération emails/twitter cibles
-|
-v
-Envoi emails/ tweet
-|
-v
-Inscription email des cibles depuis LP
-|
-v
-Email confirmation
-|
-v
-Envoi newsletter
+1. Récupération emails/twitter cibles
+2. Envoi emails/ tweet
+3. Inscription email des cibles depuis LP
+4. Email confirmation
+5. Envoi newsletter
