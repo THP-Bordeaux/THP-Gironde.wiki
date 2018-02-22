@@ -17,9 +17,9 @@ Formulaire => mailchimp
 * Google Analytics: 
   * créer compte OK
   * créer balises campagnes
-    * Twitter: domain.com?utm_source=web&utm_medium=twitter&utm_campaign=twitter_bot
-    * Email: domain.com?utm_source=email&utm_medium=email&utm_campaign=email_mairies
-    * Reddit: domain.com?utm_source=web&utm_medium=reddit&utm_campaign=reddit_posts
+    * Twitter: http://landing-thp-bordeaux.herokuapp.com/?utm_source=web&utm_medium=twitter&utm_campaign=twitter_bot
+    * Email: http://landing-thp-bordeaux.herokuapp.com/?utm_source=email&utm_medium=email&utm_campaign=email_mairies
+    * Reddit: http://landing-thp-bordeaux.herokuapp.com/?utm_source=web&utm_medium=reddit&utm_campaign=reddit_posts
 
 3/ Acquisition
 
